@@ -2,7 +2,7 @@
 1. You must support your own physical lab. (Do not ask if one device can be swapped for another.)
 1. You have a laptop or desktop computer, an Internet connection, & > 1 physical ethernet interface.
 
-* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide give you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $300?
+* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide give you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $350?
 
 
 ## Minimum buy-in kit:
@@ -11,14 +11,15 @@
 * Unmanaged switch >4 ports
 * Wired connection 1GB
 * Wireless connection 802.11 AC
+* SD card reader on laptop
 
-## The goal is a lab  < $300 USD
+## The goal is a lab  < $350 USD
 ### Connections = $33
 * Single Device: wireless/VPN/firewall/router/fax/massager/3-port  3
 * https://www.gl-inet.com/products/gl-sft1200/
 * https://www.amazon.com/gp/product/B09N72FMH5/
 
-### Computers 3*88 = 64
+### Computers 3*88 = 264
 * Fast, flexible & repurpose-able
 * 3 * Raspberry Pi  get version4  (serviceable and can be repurposed quickly)
 * Cover & minimal extras kit: https://www.amazon.com/dp/B07TTN1M7G
@@ -27,10 +28,14 @@
 * or
 * https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X/
 
+### SD cards 3*12 = $36
+* 32 GB is plenty & do not buy the "good ones"
+* https://amazon.com/Samsung-Class-Adapter-MB-MC32GA-AM/dp/B0749KG1JK/
+
 ### Routing & Firewall 
-* To do routing & firewall labs you need one usb-c to ethernet adapter which pushes your spend to 304
+* To do routing & firewall labs you need one usb-c to ethernet adapter which pushes your spend to 340
 *  https://www.amazon.com/Ethernet-Adapter-Maxonar-Thunderbolt-Compatible/dp/B08JGL51M4/
-* I suggest just a little better so you can repurpose (this puts you at $320)
+* I suggest just a little better so you can repurpose (this puts you at $364)
 * https://www.amazon.com/WAVLINK-Converter-Compatible-Microsoft-More-Black/dp/B09LYQQ6PD/
 
 ### Learning computer architecture
