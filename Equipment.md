@@ -14,7 +14,7 @@
 
 ## The goal is a lab  < $350 USD
 ### Connections = $33
-* Single Device: wireless/VPN/firewall/router/fax/massager/3-port  3
+* Single Device: wireless/VPN/firewall/router/massager/3-ports
 * https://www.gl-inet.com/products/gl-sft1200/
 * https://www.amazon.com/gp/product/B09N72FMH5/
 
