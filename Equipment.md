@@ -17,9 +17,9 @@
 
 ### Computers 3*88 = 64
 * Fast, flexible & repurpose-able
-* 3 Rasberry pies get version4  (serviceable and can be repurposed quickly)
-* Cover kits: 6 https://www.amazon.com/dp/B07TTN1M7G
-* Devices: 5-62 Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB) 
+* 3 * Raspberry Pi  get version4  (serviceable and can be repurposed quickly)
+* Cover kits: https://www.amazon.com/dp/B07TTN1M7G
+* Devices: Raspberry Pi 4 Model B 2019 Quad Core 64 Bit WiFi Bluetooth (4GB) 
 * https://www.raspberrypi.com/products/raspberry-pi-4-model-b/?variant=raspberry-pi-4-model-b-4gb
 * or
 * https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X/
