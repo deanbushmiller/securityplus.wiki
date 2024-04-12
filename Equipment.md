@@ -27,7 +27,7 @@
 ### Routing & Firewall 
 * To do routing & firewall labs you need one usb-c to ethernet adapter which pushes you just over 00
 *  https://www.amazon.com/Ethernet-Adapter-Maxonar-Thunderbolt-Compatible/dp/B08JGL51M4/
-* Ha! You are @ 04
+* Ha! You are 304
 * I suggest just a little better so you can repurpose
 * 4 https://www.amazon.com/WAVLINK-Converter-Compatible-Microsoft-More-Black/dp/B09LYQQ6PD/
 
