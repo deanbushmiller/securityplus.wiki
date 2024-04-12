@@ -2,8 +2,11 @@
 1. You must support your own physical lab. (Do not ask if one device can be swapped for another.)
 1. You have a laptop or desktop computer, an Internet connection, & > 1 physical ethernet interface.
 
+* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide give you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $300?
+
 
 ## Minimum buy-in kit:
+* Your mom and you nan has these, so should you.
 * Ethernet cables >4
 * Unmanaged switch >4 ports
 * Wired connection 1GB
@@ -25,11 +28,10 @@
 * https://www.amazon.com/Raspberry-Model-2019-Quad-Bluetooth/dp/B07TC2BK1X/
 
 ### Routing & Firewall 
-* To do routing & firewall labs you need one usb-c to ethernet adapter which pushes you just over 00
+* To do routing & firewall labs you need one usb-c to ethernet adapter which pushes your spend to 304
 *  https://www.amazon.com/Ethernet-Adapter-Maxonar-Thunderbolt-Compatible/dp/B08JGL51M4/
-* Ha! You are 304
-* I suggest just a little better so you can repurpose
-* 4 https://www.amazon.com/WAVLINK-Converter-Compatible-Microsoft-More-Black/dp/B09LYQQ6PD/
+* I suggest just a little better so you can repurpose (this puts you at $320)
+* https://www.amazon.com/WAVLINK-Converter-Compatible-Microsoft-More-Black/dp/B09LYQQ6PD/
 
 ### Learning computer architecture
 * If you do not have foundational computer architecture understanding read this:
