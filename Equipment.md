@@ -1,9 +1,8 @@
 ## Assumptions:
 1. You must support your own physical lab. (Do not ask if one device can be swapped for another.)
-1. You have a laptop or desktop computer, an Internet connection, & > 1 physical ethernet interface.
+1. You have: Intel/AMD-CPU, 2TB STORAGE, 32GB RAM laptop or desktop computer, an Internet connection, & > 1 physical ethernet interface.
 
-* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide gives you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $350?
-
+* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide gives you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $350? This is cheaper than the cost of the exam.
 
 ## Minimum buy-in kit:
 * Your mom and you nan has these, so should you.
@@ -35,7 +34,7 @@
 ### Routing & Firewall 
 * To do routing & firewall labs you need one usb-c to ethernet adapter which pushes your spend to 340
 *  https://www.amazon.com/Ethernet-Adapter-Maxonar-Thunderbolt-Compatible/dp/B08JGL51M4/
-* I suggest just a little better so you can repurpose (this puts you at $364)
+* I suggest spending a little more on the adapter so you can repurpose it, but that pushes you over budget.
 * https://www.amazon.com/WAVLINK-Converter-Compatible-Microsoft-More-Black/dp/B09LYQQ6PD/
 
 ### Learning computer architecture
