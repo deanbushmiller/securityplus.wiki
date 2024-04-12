@@ -5,5 +5,5 @@ This is a Table of Contents page
 ### Equipment
 ### Glossary
 ### Lab
-### [https://github.com/deanbushmiller/securityplus/wiki/Software](https://github.com/deanbushmiller/securityplus/wiki/Software)
+### [Software](https://github.com/deanbushmiller/securityplus/wiki/Software)
 
