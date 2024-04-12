@@ -10,7 +10,7 @@
 * Unmanaged switch >4 ports
 * Wired connection 1GB
 * Wireless connection 802.11 AC
-* SD card reader on laptop
+* SD card reader
 
 ## The goal is a lab  < $350 USD
 ### Connections = $33
