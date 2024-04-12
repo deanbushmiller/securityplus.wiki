@@ -2,7 +2,7 @@ Welcome to the securityplus wiki!
 This is a Table of Contents page
 ### Activities
 ### Cloud
-### Equipment
+### [Equipment](https://github.com/deanbushmiller/securityplus/wiki/Equipment)
 ### Glossary
 ### Lab
 ### [Software](https://github.com/deanbushmiller/securityplus/wiki/Software)
