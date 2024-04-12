@@ -37,6 +37,10 @@
 * I suggest spending a little more on the adapter so you can repurpose it, but that pushes you over budget.
 * https://www.amazon.com/WAVLINK-Converter-Compatible-Microsoft-More-Black/dp/B09LYQQ6PD/
 
+### Assembly
+* Need a small screwdriver, a razor knife, and it is much easier if you have a piece of soft foam
+* Assembly video here !!! 20240412
+
 ### Learning computer architecture
 * If you do not have foundational computer architecture understanding read this:
 * https://learning.oreilly.com/library/view/learning-computer-architecture/9781119183938/
