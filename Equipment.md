@@ -2,7 +2,7 @@
 1. You must support your own physical lab. (Do not ask if one device can be swapped for another.)
 1. You have a laptop or desktop computer, an Internet connection, & > 1 physical ethernet interface.
 
-* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide give you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $350?
+* If you fill out the form https://www.comptia.org/training/books/security-sy0-701-study-guide the study guide gives you a list on the last page that leaves you with a list that will cost you 1,000 - 4,000 USD. So let us get this down to a manageable number... $350?
 
 
 ## Minimum buy-in kit:
