@@ -1,4 +1,4 @@
-Can you use each one of these commands on a linux O.S.
+Can you use each one of these commands on a linux O.S.?
 1. man
 1. ls
 1. cd
