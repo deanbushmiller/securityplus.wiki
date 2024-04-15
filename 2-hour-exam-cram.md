@@ -14,3 +14,17 @@
 8. For business continuity planning computing resources what 2 technologies have typically made cold sites and warm sites irrelevant?
 9. When would you use DLP instead of IPS?
 10. What is the access control system that can implement all of the requirements of zero trust?
+
+## This 2-hour session is not about what you know 
+* It's about figuring out what you don't know and how to fix that 
+* Before you go in and take the exam trying to pass with blind luck
+* I could coddle you and tell you how great you are but then you lose $350.
+
+## Process
+* This process is about identifying some of what you do not know.(not all)
+* Then having a process for examining every component of the 701 exam in the same fashion
+## Tools
+* Get 1000 3x5 notecards & a four color nurses pen before we meet.
+* Every time you don't understand something print just that one word on the blank side of the notecards
+* look it up after or two hours together do not try to get the answers in the class. You will waste your time.
+
