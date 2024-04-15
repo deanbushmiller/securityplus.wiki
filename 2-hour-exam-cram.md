@@ -26,5 +26,5 @@
 ## Tools
 * Get 1000 3x5 notecards & a four color nurses pen before we meet.
 * Every time you don't understand something print just that one word on the blank side of the notecards
-* look it up after or two hours together do not try to get the answers in the class. You will waste your time.
+* look it up after our session =  do not try to get the answers in the session. You will waste your time.
 
