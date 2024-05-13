@@ -11,6 +11,7 @@ Your goal is to identify whether this is primarily a problem of confidentiality,
 </li><li>Granting of access is based on the user’s role rather than his or her identity. A user has access rights and privileges based on the assigned role.
 </li><li>Roles define  access rights and privileges based on job authority and responsibilities within a job function. Permissions are grouped by role name.
 </li>
+<br>
 ## CASE 2
 
 ## CASE 3
