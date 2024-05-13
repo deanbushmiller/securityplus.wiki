@@ -15,26 +15,37 @@ Your goal is to identify whether this is primarily a problem of confidentiality,
 </p>
 
 ## CASE 2
+
 <p>
 <br>
 </p>
+
 ## CASE 3
+
 <p>
 
 </p>
+
 ## CASE 4
+
 <p>
 
 </p>
+
 ## CASE 5
+
 <p>
 
 </p>
+
 ## CASE 6
+
 <p>
 
 </p>
+
 ## CASE 7
+
 <p>
 
 </p>
