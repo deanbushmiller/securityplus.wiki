@@ -39,7 +39,17 @@ Your goal is to identify whether this is primarily a problem of confidentiality,
 ## CASE 3
 
 <p>
-
+<p>SOURCE: https://www.crn.com/news/security/connectwise-tool-used-as-entry-point-in-texas-ransomware-attack<br></p>
+<p>These articles have been snipped- Pleas read to stop point for class<br></p>
+    <li>An on-premises version of ConnectWise Control was used to seed the endpoints in a ransomware attack in Texas last month, and ConnectWise is working with law enforcement as it investigates how the attack happened and who carried it out, ConnectWise
+        Chief Information and Security Officer John Ford told CRN.</li>
+    <li>In the case of the Aug. 16 Lone Star State ransomware attack—which resulted in portions of 22 town and county networks being locked behind encryption keys—Ford said that because the MSP partner used an on-premises version of ConnectWise Control he
+        isn’t sure if it had the most up-to-date version of the product, if it had multifactor authentication turned on, or if it was vigilant with patches.</li>
+    <li>“We literally don’t have any access to the logs or the configuration,” Ford said. “Unless they call us and ask us for support, we don’t have the ability to see that. I wasn’t trying to be intentionally vague. I’m sure that in the investigation that
+        is going on those logs will be collected. It’s possible at some point that ConnectWise will have availability to that. We just don’t have the data, unfortunately.”</li>
+    <li>With an increasing number of attackers using the power of remote access tools, ConnectWise—which has been leading an industrywide effort to educate and secure MSPs from the scourge of ransomware—has opted as of Oct. 1 to implement multifactor authentication
+        by default.</li>
+    <li>Ford said while requiring multifactor authentication (MFA) by default as opposed to sitting on the system as an option could create some “abrasion” among customers, it’s “the right thing to do.”</li>
 </p>
 
 ## CASE 4
