@@ -120,12 +120,6 @@ Author: Alice Lipowicz <br>
 
 </p>
 
-## CASE 7
-
-<p>
-
-</p>
-
 
 
 
