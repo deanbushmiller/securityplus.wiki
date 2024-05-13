@@ -12,6 +12,8 @@ Your goal is to identify whether this is primarily a problem of confidentiality,
 </li><li>Roles define  access rights and privileges based on job authority and responsibilities within a job function. Permissions are grouped by role name.
 </li>
 <br>
+</p>
+
 ## CASE 2
 
 ## CASE 3
