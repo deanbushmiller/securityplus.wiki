@@ -1,0 +1,51 @@
+* Autopsy
+* cat
+* chmod
+* concat
+* Cuckoo
+* curl
+* dd
+* dig
+* diskpart
+* dnsenum
+* echo
+* file
+* find
+* format
+* fsutil
+* FTK imager
+* grep
+* head
+* hping
+* ifconfig
+* ipconfig
+* journalctl
+* logger
+* Memdump
+* nbtstat
+* Nessus / openVAS Green bone
+* netcat
+* netstat
+* nmap
+* nslookup
+* paste
+* pathping
+* ping
+* print route
+* printf
+* read
+* rm
+* route print
+* scanless
+* sn1per
+* tail
+* tcpdump
+* Tcpreplay
+* theHarvester
+* traceroute
+* tracert
+* uncompress
+* WinHex
+* Wireshark
+* write
+* Zenmap
