@@ -53,8 +53,8 @@
 > Some of the biggest misconceptions in cyber security are around cryptography and Wi-Fi
 > Let's minimize that by learning our algorithms and their use
 > Homework
-> > Wireless security reading
+> > * Wireless security reading
 > > https://learning.oreilly.com/library/view/cwna-certified-wireless/9781119734505/c17.xhtml#head-2-239
-> > Know your current standards
-> > Cryptography
+> > * Know your current standards
+> > * Cryptography
 > > https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation
