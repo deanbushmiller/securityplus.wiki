@@ -42,12 +42,12 @@
 > > > > sudo apt install gtkhash
 > 2. Compare the hash
 > > From original site example putty
-> > https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
-> > FREE AND NOT CURRENT
+> > * https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html
+> > * FREE AND NOT CURRENT
 > > https://www.hashsets.com/nsrl/national_software_reference_library_search.php
-> > PAID AND UP TO DATE
+> > * PAID AND UP TO DATE
 > > https://www.hashsets.com/subscription-overview/
-> > I think it is bad
+> > * I think it is bad
 > > https://www.virustotal.com/gui/home/upload
 ## Algorithms, Cryptography and Wi-Fi 
 > Some of the biggest misconceptions in cyber security are around cryptography and Wi-Fi
