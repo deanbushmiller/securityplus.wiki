@@ -11,7 +11,7 @@
 > You need a list of exam-specific tools
 > > * Linux command line handbook
 > > https://flaviocopes.com/access/
-> > * Sec+ 701 narrowed down mixed 
+> > * Sec+ 701 narrowed down mixed [Link](https://github.com/deanbushmiller/securityplus/wiki/Command-line-tools)
 ##  Notecard
 > Front
 > > Tool name
