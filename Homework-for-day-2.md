@@ -9,7 +9,8 @@
 ## Concept
 > 25% of tools questions can be answered by knowing the command syntax
 > You need a list of exam-specific tools
-> > Linux command line handbook
+> > * Linux command line handbook
+> > https://flaviocopes.com/access/
 > > Sec+ 701 narrowed down mixed 
 ##  Notecard
 > Front
