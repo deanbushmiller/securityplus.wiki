@@ -1,5 +1,6 @@
 # These cases are reviewed in class briefly.
-Your goal is to identify whether this is primarily a problem of confidentiality, integrity, availability, or non-repudiation.
+## Your goal is to identify whether this is primarily a problem of confidentiality, integrity, availability, or non-repudiation.
+## You have 60 seconds
 1. Cinterion IoT Cellular Modules Vulnerable to SMS Compromise	https://www.bankinfosecurity.com/cinterion-iot-cellular-modules-vulnerable-to-sms-compromise-a-25183
 1. Critical Flaws Found in Popular LearnPress LMS Plugin for WordPress	https://securityonline.info/critical-flaws-found-in-popular-learnpress-lms-plugin-for-wordpress/
 1. Hackers Steal Credit Card Data of Deal-Seeking Shoppers	https://www.bankinfosecurity.com/hackers-steal-credit-card-data-deal-seeking-shoppers-a-25171
