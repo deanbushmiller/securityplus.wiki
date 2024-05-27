@@ -11,3 +11,4 @@ After the first version and we can confirm how students are building their own l
 *   https://www.freecodecamp.org/news/home-network-security-with-suricata-raspberrypi4-python/
 *   https://www.youtube.com/watch?v=pV7P2ADtfDs
 *   https://pi-hole.net/
+*   https://dfirmadness.com/building-a-siem-at-home/
