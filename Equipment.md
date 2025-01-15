@@ -12,7 +12,7 @@
 * Wireless connection 802.11 AC
 * SD card reader
 
-## The goal is a lab  < $350 USD
+## The goal is a lab  < $350 USD ( as of 20250114 $416.96 U.S.)
 ### Connections = $33
 * Single Device: wireless/VPN/firewall/router/massager/3-ports
 * https://www.gl-inet.com/products/gl-sft1200/
