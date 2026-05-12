@@ -12,13 +12,13 @@
 * Wireless connection 802.11 AC
 * SD card reader
 
-## The goal is a lab  < $350 USD ( as of 20250114 $416.96 U.S.)
+## The goal is a lab  < $350 USD ( as of 20260512 $446.96 U.S.)
 ### Connections = $33
 * Single Device: wireless/VPN/firewall/router/massager/3-ports
 * https://www.gl-inet.com/products/gl-sft1200/
 * https://www.amazon.com/gp/product/B09N72FMH5/
 
-### Computers 3*88 = 264
+### Computers 3*99 = $297
 * Fast, flexible & repurpose-able
 * 3 * Raspberry Pi  get version4  (serviceable and can be repurposed quickly)
 * Cover & minimal extras kit: https://www.amazon.com/dp/B07TTN1M7G
